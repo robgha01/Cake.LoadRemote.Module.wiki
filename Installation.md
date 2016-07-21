@@ -1,0 +1,1 @@
+[Download](https://github.com/robgha01/Cake.LoadRemote.Module/releases/latest) and unzip the latest release file for "Cake.LoadRemote.Module" in youre modules directory.
